@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0758d9">
+  <meta name="description" content="Découvrez notre sélection d'ordinateurs, téléphones et accessoires électroniques.">
+  <title>BoutiqueTech — Boutique électronique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Livraison offerte dès 50 000 FCFA <span>•</span> Paiement sécurisé</div>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="BoutiqueTech, accueil">
+      <span class="brand-icon">B</span>Boutique<span>Tech</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#produits">Boutique</a>
+      <a href="#avantages">Nos avantages</a>
+    </nav>
+
+    <button class="cart-button" id="cart-button" aria-label="Voir le panier">
+      Panier <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <span class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          LA TECHNOLOGIE À PORTÉE DE MAIN
+        </span>
+
+        <h1>Le bon équipement.<br><span>Le bon prix.</span></h1>
+
+        <p>
+          Tout ce qu’il vous faut pour rester connecté, travailler et vous divertir.
+          Choisissez votre prochain coup de cœur.
+        </p>
+
+        <a class="primary-button" href="#produits">
+          Découvrir la boutique <span>↗</span>
+        </a>
+
+        <div class="hero-proof">
+          <div class="proof-avatars">
+            <span>✓</span><span>★</span><span>+</span>
+          </div>
+          <span>Des clients satisfaits, chaque jour</span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Sélection d'appareils électroniques">
+        <div class="art-glow"></div>
+        <div class="art-tag tag-top"><span></span> Bons plans tech</div>
+
+        <div class="device-laptop">
+          <div class="laptop-screen">
+            <div class="screen-orb"></div>
+            <span>TECH<br>FOR YOU</span>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+
+        <div class="device-phone">
+          <div class="phone-camera"></div>
+          <div class="phone-screen"><span>10:08</span><i></i></div>
+        </div>
+
+        <div class="device-earbuds">
+          <div class="earbud-case"><div class="case-light"></div></div>
+          <div class="bud bud-one"></div>
+          <div class="bud bud-two"></div>
+        </div>
+
+        <div class="art-tag tag-bottom">La tech qui vous ressemble</div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 — 04</span>
+        <span class="hero-line"></span>
+        <span>Découvrez notre sélection</span>
+      </div>
+    </section>
+
+    <section class="shop-section" id="produits">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">NOTRE SÉLECTION</span>
+          <h2>La tech qu’il vous faut<span>.</span></h2>
+          <p>Des essentiels bien choisis, pour tous les jours.</p>
+        </div>
+
+        <div class="shop-tools">
+          <label class="search-box">
+            <span>⌕</span>
+            <input id="search" type="search" placeholder="Rechercher un produit…" aria-label="Rechercher un produit">
+          </label>
+          <button class="filter-button" id="filter-button">☷ <span>Catégories</span></button>
+        </div>
+      </div>
+
+      <div class="category-list" id="categories" aria-label="Filtrer par catégorie">
+        <button class="category active" data-category="Tous">Tout voir <span>08</span></button>
+        <button class="category" data-category="Ordinateurs">Ordinateurs</button>
+        <button class="category" data-category="Téléphones">Téléphones</button>
+        <button class="category" data-category="Audio">Audio</button>
+        <button class="category" data-category="Accessoires">Accessoires</button>
+        <button class="category" data-category="Télévisions">Télévisions</button>
+      </div>
+
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <p class="no-results" id="no-results" hidden>
+        Aucun produit ne correspond à votre recherche.
+      </p>
+
+      <div class="shop-footer">
+        <span>Une question sur un produit ?</span>
+        <a href="mailto:contact@boutiquetech.example">Écrivez-nous <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="benefits" id="avantages">
+      <div class="benefit">
+        <span class="benefit-icon">03</span>
+        <div><h3>Livraison rapide</h3><p>Recevez votre commande sans attendre.</p></div>
+      </div>
+      <div class="benefit">
+        <span class="benefit-icon">01</span>
+        <div><h3>Paiement sécurisé</h3><p>Vos achats en toute tranquillité.</p></div>
+      </div>
+      <div class="benefit">
+        <span class="benefit-icon">02</span>
+        <div><h3>À votre écoute</h3><p>Notre équipe est là pour vous aider.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#accueil">
+      <span class="brand-icon">B</span>Boutique<span>Tech</span>
+    </a>
+    <span>© 2025 BoutiqueTech. La technologie, simplement.</span>
+    <a href="mailto:contact@boutiquetech.example">Contact</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
